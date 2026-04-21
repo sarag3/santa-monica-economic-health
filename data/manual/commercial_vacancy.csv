@@ -1,0 +1,21 @@
+date,location,vacancy_type,vacancy_pct,occupancy_pct,notes,source
+2019-01-01,Santa Monica (citywide),office,13.0,,Pre-COVID baseline estimate,LA Business Journal
+2019-01-01,Santa Monica (citywide),retail,8.0,,Pre-COVID estimate (industry standard ~5-8%),Industry estimate
+2020-06-01,Santa Monica (citywide),retail,15.0,,COVID peak - many temporary closures,Estimate from news reports
+2021-03-01,Third Street Promenade,retail,30.0,,Post-COVID / post-unrest vacancy spike,News reports
+2022-01-01,Santa Monica (citywide),office,25.0,,Tech layoffs beginning; remote work persisting,CoStar via news
+2022-01-01,Santa Monica (citywide),retail,12.0,,Partial recovery from COVID,Estimate
+2023-04-01,Santa Monica (citywide),housing,8.0,,Residential vacancy,SMDP (Apr 2023)
+2023-05-01,Santa Monica (citywide),housing,10.3,,53422 units / 47941 occupied,CA Dept of Finance via SM Mirror
+2024-03-01,Downtown Santa Monica,retail,45.0,,Downtown specifically - includes office-retail mixed,SM Observer (Mar 2024)
+2024-05-01,Third Street Promenade,retail,25.0,75.0,73 of 97 ground-floor spaces occupied,SM Mirror / SFGate (May 2024)
+2024-05-01,Third Street Promenade 1200 block,retail,38.0,,Worst block on the Promenade,SM Mirror (May 2024)
+2024-06-01,Santa Monica (citywide),retail,16.0,,Highest in decades,LA Business Journal
+2024-06-01,Santa Monica (citywide),office,35.0,,Including sublet + abandoned leases,LA Business Journal
+2025-06-01,Santa Monica (citywide),retail,15.7,,Highest level in a decade,LA Business Journal (Q2 2025)
+2025-06-01,Santa Monica (citywide),office,31.0,,Remained elevated,illi CRE / CoStar
+2025-12-01,Santa Monica (citywide),housing,10.0,,Population decrease + housing increase,SMDP
+2026-04-01,Third Street Promenade,retail,24.0,76.0,1200 block 65% / 1300 block 83% / 1400 block 78%,Downtown SM Inc (Apr 2026)
+2026-04-01,Third Street Promenade 1200 block,retail,35.0,65.0,Worst block - slight improvement from 38%,Downtown SM Inc (Apr 2026)
+2026-04-01,Third Street Promenade 1300 block,retail,17.0,83.0,,Downtown SM Inc (Apr 2026)
+2026-04-01,Third Street Promenade 1400 block,retail,22.0,78.0,,Downtown SM Inc (Apr 2026)

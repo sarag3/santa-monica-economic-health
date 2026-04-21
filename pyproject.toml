@@ -1,0 +1,63 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "professional-santamonica"
+version = "0.1.0"
+description = "Survival analysis of retail businesses in Santa Monica, CA"
+requires-python = ">=3.11"
+
+dependencies = [
+    # Data collection
+    "requests>=2.31",
+    "beautifulsoup4>=4.12",
+    "waybackpy>=3.0",
+    "sodapy>=2.2",
+
+    # Data processing
+    "pandas>=2.1",
+    "pyarrow>=14.0",
+    "numpy>=1.26",
+    "thefuzz[speedup]>=0.20",
+
+    # Survival analysis
+    "lifelines>=0.28",
+    "statsmodels>=0.14",
+    "scipy>=1.11",
+
+    # Visualization
+    "matplotlib>=3.8",
+    "seaborn>=0.13",
+    "plotly>=5.18",
+
+    # Utilities
+    "python-dotenv>=1.0",
+    "tqdm>=4.66",
+    "tenacity>=8.2",
+    "ratelimit>=2.2.1",
+    "loguru>=0.7",
+
+    # Census data
+    "census>=0.8",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4",
+    "jupyter>=1.0",
+    "ipykernel>=6.27",
+    "black>=23.12",
+    "ruff>=0.1",
+]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.black]
+line-length = 100
+target-version = ["py311"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

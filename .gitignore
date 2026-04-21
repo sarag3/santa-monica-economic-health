@@ -1,0 +1,30 @@
+# Environment / secrets
+.env
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Raw and processed data (large, regeneratable from collectors)
+data/raw/
+data/processed/
+
+# Keep hand-curated manual data (CSVs in data/manual/ are tracked)
+# Keep PNG dashboard exports (proof-of-work); skip large interactive HTML
+output/plots/*.html
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
